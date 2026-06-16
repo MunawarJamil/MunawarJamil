@@ -54,14 +54,14 @@ Swagger/OpenAPI · Postman · Git
 
 ## 🚀 Featured Projects
 
-### [`model-gateway-api`](https://github.com/MunawarJamil/model-gateway-api) — AI API Gateway
+### [`model-gateway-api`](https://model-gateway.duckdns.org/api) — AI API Gateway
 > Production-ready AI gateway built with NestJS sitting between clients and multiple LLM providers (Gemini, Groq) with auto-fallback.
 
 ```
 ✦ 3 completion modes — sync · SSE streaming · async (BullMQ)
 ✦ Redis sliding window rate limiting per API key
 ✦ Monthly token metering + webhook delivery with HMAC signatures
-✦ Swagger docs · multi-stage Docker · deployed on Railway
+✦ Swagger docs · multi-stage Docker · deployed on AWS EC2
 ```
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -69,7 +69,7 @@ Swagger/OpenAPI · Postman · Git
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Live →** [model-gateway-api-production.up.railway.app/api](https://model-gateway-api-production.up.railway.app/api)
+**Live →**(https://model-gateway.duckdns.org/api)
 
 ---
 
