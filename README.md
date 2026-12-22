@@ -20,12 +20,13 @@
 
 ```js
 const munawar = {
-  role       : "Full-Stack AI Engineer",
-  location   : "Pakistan (Open to Relocate / Remote)",
+ role       : "Full-Stack & AI Engineer",
+  location   : "Pakistan (Open to Remote / Relocation)",
   company    : "Aqar-port · Jordan (Remote)",
-  experience : "4+ years",
+  experience : "3+ years",
+  stack      : ["Python", "FastAPI", "PostgreSQL", "Node.js", "TypeScript","React"],
   focus      : ["AI Agents & RAG", "Backend Architecture", "Multi-Tenant SaaS"],
-  currently  : "Engineering production LLM systems, RAG pipelines & scalable backends",
+  currently  : "Building production LLM systems, RAG pipelines & scalable backends",
 };
 ```
 
@@ -35,32 +36,55 @@ const munawar = {
 
 **AI & LLM**
 ```
-LangGraph · LangChain · RAG Architectures · Qdrant Vector DB
-Hybrid Search (Dense + Sparse/RRF) · Tool Calling · Human-in-the-Loop
-OpenRouter · OpenAI · Anthropic · Prompt Engineering
+LangGraph · LangChain · MCP (Model Context Protocol) · AI Agents · Tool Calling
+Hybrid RAG (Dense + BM25/RRF) · Qdrant · pgvector · Human-in-the-Loop
+LLM Evaluation (DeepEval) · LLM Guardrails · OpenAI · Gemini · OpenRouter
 ```
 
 **Backend**
 ```
-Python (FastAPI) · Node.js (NestJS) · Express · TypeScript · REST APIs
-PostgreSQL · PgBouncer · Redis · BullMQ · ARQ · WebSockets / Socket.IO
-SSE Streaming · Webhooks · Prisma ORM · SQLAlchemy · Zod
+Python (FastAPI) · Node.js · TypeScript · REST APIs
+PostgreSQL · Redis · SQLAlchemy · Prisma · Pydantic · Zod
+ARQ · BullMQ · WebSockets (Socket.IO) · SSE Streaming · Webhooks
 ```
 
 **Frontend**
 ```
-React · Next.js · TypeScript · TanStack Query · Tailwind CSS · Shadcn UI · Zustand
+React · Next.js · TypeScript · TanStack Query · Zustand
+Tailwind CSS · shadcn/ui
 ```
 
-**DevOps & Observability**
+**DevOps, Testing & Observability**
 ```
-Docker · Docker Compose · Nginx · AWS EC2 · Prometheus · Grafana
-Locust · GitHub Actions (CI/CD) · Swagger/OpenAPI · Git
+Docker · GitHub Actions (CI/CD) · AWS EC2 · DigitalOcean · Cloudflare Workers
+Nginx · Caddy · PgBouncer · Prometheus · Grafana
+Pytest · Vitest · Locust · OpenAPI/Swagger · Git
 ```
-
 ---
 
 ## 🚀 Featured Projects
+
+
+### [`ServLytics`](https://github.com/MunawarJamil/servlytics) — AI Restaurant Operations & BI Platform
+> Multi-location restaurant intelligence platform with POS analytics, anomaly detection, and an AI assistant for owners. **[Live Demo →](https://servlytics.dine-ops.workers.dev)**
+
+```
+✦ 5 bounded LangGraph workflows + MCP server with read-only tools & approval-gated actions
+✦ Hybrid RAG (Qdrant dense + BM25/RRF) with strict per-restaurant data isolation
+✦ Central LLM gateway: PII redaction, prompt-injection defense, atomic Redis token/cost budgets
+✦ Deterministic KPI & anomaly engine — AI explains the numbers, never calculates them
+✦ DeepEval suite (RAG, tool calling, OWASP LLM safety) with CI-gated automated deployment
+```
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6F00?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC2626?style=flat-square&logo=qdrant&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
 
 ### [`PropChat`](https://github.com/MunawarJamil/realestate_ai) — Multi-Tenant Real Estate AI Platform
 > Production-grade conversational AI platform for real estate agencies with grounded RAG, real-time broker handoff, and an embeddable website widget.
